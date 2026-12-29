@@ -1,11 +1,38 @@
-# Waymark
+<p align="center"><a href="README.md">English</a> · <b>Deutsch</b></p>
 
-[English](README.md) · **Deutsch** · [Projektseite](https://einfachruwen.github.io/waymark/?lang=de)
+<p align="center">
+  <img src="src/web/public/favicon.svg" alt="Logo von Waymark" width="96" height="96">
+</p>
 
-**Ein privater Link-Kürzer zum Selbsthosten: eine quelloffene Alternative zu gehosteten Diensten wie Short.io, auf Infrastruktur unter deiner Kontrolle.**
+<h1 align="center">Waymark</h1>
+
+<p align="center"><b>Ein privater Link-Kürzer zum Selbsthosten, für deine eigenen Domains.</b></p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/EinfachRuwen/waymark?style=flat-square" alt="License"></a>
+  <img src="https://img.shields.io/github/languages/top/EinfachRuwen/waymark?style=flat-square" alt="Top language">
+  <a href="https://github.com/EinfachRuwen/waymark/commits"><img src="https://img.shields.io/github/last-commit/EinfachRuwen/waymark?style=flat-square" alt="Last commit"></a>
+  <a href="https://github.com/EinfachRuwen/waymark/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/EinfachRuwen/waymark/ci.yml?style=flat-square&label=build" alt="Build status"></a>
+</p>
+
+<p align="center">
+  <a href="https://waymark.fcrw.cc"><b>Projektseite</b></a>
+</p>
+
 Eigene Domains, Weiterleitung nach Land und Gerät, A/B-Tests, Passwort- und Ablaufregeln, QR-Codes, datensparsame Statistiken, ein Team mit Rollen, API-Keys mit Berechtigungen und signierte Webhooks. Läuft kostenlos auf Cloudflare Workers + D1 oder überall, wo Docker oder Node läuft, mit einer SQLite-Datei.
 
-![Übersicht](docs/screenshots/overview.png)
+![Übersicht](docs/screenshots/de/overview.png)
+
+<table>
+<tr>
+<td><img src="docs/screenshots/de/links.png" alt="Linkliste"></td>
+<td><img src="docs/screenshots/de/link-detail.png" alt="Link-Details mit Weiterleitung und Statistik"></td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/de/editor-targeting.png" alt="Weiterleitungsregeln im Link-Editor"></td>
+<td><img src="docs/screenshots/de/dark-overview.png" alt="Dunkles Design"></td>
+</tr>
+</table>
 
 Niemand kann sich selbst registrieren. Der Owner legt das erste Konto an und lädt alle anderen ein. Links entstehen in der App, über die API oder per Import. Öffentliches Kürzen schaltest du nur ein, wenn du es willst.
 
@@ -192,7 +219,10 @@ Aufbau: `src/server` (Hono-App, Weiterleitung, API-Routen, Speicher-Adapter, Ein
 
 ## Lizenz
 
+MIT. Archivo und JetBrains Mono stehen unter der SIL Open Font License (siehe `src/web/public/fonts`).
+
 Short.io, Bitly und die anderen hier genannten Dienste sind Marken ihrer jeweiligen Inhaber. Waymark ist ein unabhängiges Open-Source-Projekt und steht in keiner Verbindung zu ihnen, wird von ihnen weder unterstützt noch empfohlen. Die Namen werden nur genannt, um Kompatibilität und Importe zu beschreiben.
 
+---
 
-MIT. Archivo und JetBrains Mono stehen unter der SIL Open Font License (siehe `src/web/public/fonts`).
+<p align="center"><sub>Gefällt's dir? Du kannst mich <a href="https://ko-fi.com/ruwig">auf Ko-fi unterstützen</a> ☕</sub></p>
