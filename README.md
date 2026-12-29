@@ -1,8 +1,24 @@
-# Waymark
+<p align="center"><b>English</b> · <a href="README.de.md">Deutsch</a></p>
 
-**English** · [Deutsch](README.de.md) · [Project site](https://einfachruwen.github.io/waymark/)
+<p align="center">
+  <img src="src/web/public/favicon.svg" alt="Waymark logo" width="96" height="96">
+</p>
 
-**A private, self-hosted link shortener: an open-source alternative to hosted services like Short.io, on infrastructure you control.**
+<h1 align="center">Waymark</h1>
+
+<p align="center"><b>A private, self-hosted link shortener for your own domains.</b></p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/EinfachRuwen/waymark?style=flat-square" alt="License"></a>
+  <img src="https://img.shields.io/github/languages/top/EinfachRuwen/waymark?style=flat-square" alt="Top language">
+  <a href="https://github.com/EinfachRuwen/waymark/commits"><img src="https://img.shields.io/github/last-commit/EinfachRuwen/waymark?style=flat-square" alt="Last commit"></a>
+  <a href="https://github.com/EinfachRuwen/waymark/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/EinfachRuwen/waymark/ci.yml?style=flat-square&label=build" alt="Build status"></a>
+</p>
+
+<p align="center">
+  <a href="https://waymark.fcrw.cc"><b>Project site</b></a>
+</p>
+
 Branded short links, geo and device targeting, A/B splits, password and expiry rules, QR codes, privacy-friendly analytics, a team with roles, scoped API keys and signed webhooks. It runs for free on Cloudflare Workers + D1, or anywhere Docker or Node runs, with a SQLite file.
 
 ![Overview](docs/screenshots/overview.png)
@@ -33,7 +49,6 @@ Nobody can sign up. The owner creates the first account and invites everyone els
 - [API](#api)
 - [Privacy & security](#privacy--security)
 - [Development](#development)
-- [Auf Deutsch](#auf-deutsch)
 
 ## Features
 
@@ -202,13 +217,12 @@ DATABASE_PATH=./data/waymark.db npx tsx scripts/seed-demo.ts   # demo data
 
 Layout: `src/server` (Hono app, redirect path, API routes, storage adapters, entries for Workers and Node), `src/web` (React admin UI), `src/shared` (permissions and API reference used by both). Design decisions are in [docs/DESIGN.md](docs/DESIGN.md).
 
-## Auf Deutsch
-
-Die vollständige deutsche Anleitung steht in [README.de.md](README.de.md). The admin UI and the visitor pages are available in English and German; the language follows the browser and can be switched in the sidebar.
-
 ## License
+
+MIT. Archivo and JetBrains Mono are under the SIL Open Font License (see `src/web/public/fonts`).
 
 Short.io, Bitly and the other services named here are trademarks of their respective owners. Waymark is an independent open-source project and is not affiliated with, sponsored or endorsed by any of them. Names are used only to describe compatibility and imports.
 
+---
 
-MIT. Archivo and JetBrains Mono are under the SIL Open Font License (see `src/web/public/fonts`).
+<p align="center"><sub>Like it? You can <a href="https://ko-fi.com/ruwig">support me on Ko-fi</a> ☕</sub></p>
